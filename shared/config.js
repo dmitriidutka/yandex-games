@@ -1,0 +1,1 @@
+window.GAME_CONFIG={siteUrl:"https://dmitriidutka.github.io/my-games",donateUrl:"https://yoomoney.ru/to/410013374324105",studioTitle:"МОИ МИНИ-ИГРЫ",authorName:"Инди-разработчик"};

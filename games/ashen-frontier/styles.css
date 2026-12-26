@@ -1,0 +1,28 @@
+:root { --accent: #f97316; --accent-text: #fff; }
+
+/* стартовое меню видно по умолчанию, остальные — по .hidden */
+#modalStart { display: flex; }
+#modalStart.hidden { display: none; }
+
+.party-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.hero-card {
+  padding: 6px; border-radius: 10px; background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border); text-align: left; cursor: pointer;
+}
+.hero-card.active { border-color: var(--accent); background: rgba(249,115,22,0.16); }
+.hero-card.dead { opacity: 0.4; }
+
+.row-between { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+
+.chip {
+  padding: 7px 6px; border-radius: 9px; border: 1px solid var(--border);
+  background: rgba(255,255,255,0.06); color: var(--text); font-size: 12px; font-weight: 700; cursor: pointer;
+}
+.chip.selected { border-color: var(--accent); background: rgba(249,115,22,0.22); }
+
+.upg-item {
+  padding: 9px; border-radius: 10px; background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 8px;
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#2a1a3a"/>
+      <stop offset="55%" stop-color="#150e20"/>
+      <stop offset="100%" stop-color="#07050c"/>
+    </radialGradient>
+    <linearGradient id="drill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+
+  <!-- Слои породы -->
+  <rect x="14" y="78" width="100" height="16" rx="4" fill="#3f2a1f"/>
+  <rect x="14" y="94" width="100" height="20" rx="4" fill="#2a2f3a"/>
+  <circle cx="34" cy="86" r="3.5" fill="#a88b4a"/>
+  <circle cx="92" cy="102" r="4" fill="#7dd3fc"/>
+  <path d="M46 104 L54 96 L62 104 Z" fill="#f97316" opacity="0.85"/>
+
+  <!-- Светящееся ядро внизу -->
+  <circle cx="64" cy="112" r="8" fill="url(#core)"/>
+  <circle cx="64" cy="112" r="3.5" fill="#fff8d6"/>
+
+  <!-- Дрон с буром -->
+  <g transform="translate(64 48)">
+    <rect x="-18" y="-18" width="36" height="30" rx="9" fill="url(#drill)" stroke="#1e293b" stroke-width="2.5"/>
+    <circle cx="0" cy="-4" r="7.5" fill="#0ea5e9"/>
+    <circle cx="-2.5" cy="-6.5" r="2.6" fill="#e0f7ff"/>
+    <path d="M-10 12 L0 32 L10 12 Z" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+    <path d="M-5 18 L5 18" stroke="#78350f" stroke-width="2"/>
+  </g>
+
+  <!-- Искры -->
+  <circle cx="48" cy="24" r="2" fill="#fbbf24"/>
+  <circle cx="84" cy="30" r="1.8" fill="#7dd3fc"/>
+  <circle cx="92" cy="20" r="1.5" fill="#f97316"/>
+</svg>

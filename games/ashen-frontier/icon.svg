@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#2b1a15"/>
+      <stop offset="55%" stop-color="#181012"/>
+      <stop offset="100%" stop-color="#09070d"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="55%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="ash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Фон -->
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+
+  <!-- Дальние скалы -->
+  <path d="M0 86 L18 70 L32 78 L48 62 L64 76 L82 64 L98 78 L114 68 L128 80 L128 128 L0 128 Z"
+        fill="#140e12" opacity="0.9"/>
+
+  <!-- Пепельный вихрь (дуги) -->
+  <path d="M20 52 C 36 34, 60 30, 78 40 C 92 48, 100 60, 96 70"
+        fill="none" stroke="#f97316" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M28 64 C 42 52, 62 50, 76 58 C 86 64, 90 72, 88 80"
+        fill="none" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Пламя в центре -->
+  <path d="M64 26 C 76 42, 84 54, 84 68 C 84 82, 76 92, 64 92 C 52 92, 44 82, 44 68 C 44 58, 50 50, 56 42 C 57 48, 60 50, 62 48 C 61 40, 61 32, 64 26 Z"
+        fill="url(#flame)"/>
+  <path d="M64 52 C 70 60, 73 66, 73 72 C 73 78, 69 82, 64 82 C 59 82, 55 78, 55 72 C 55 68, 58 64, 61 60 C 62 63, 63 63, 64 52 Z"
+        fill="#fde68a" opacity="0.9"/>
+
+  <!-- Четыре героя внизу (силуэты-кружки с цветами классов) -->
+  <g>
+    <!-- Воин -->
+    <circle cx="34" cy="104" r="9" fill="#1e293b" stroke="#ef4444" stroke-width="2.2"/>
+    <rect x="31" y="98" width="6" height="6" rx="2" fill="#cbd5e1"/>
+    <!-- Паладин -->
+    <circle cx="54" cy="108" r="9" fill="#1e293b" stroke="#f59e0b" stroke-width="2.2"/>
+    <path d="M50 100 L54 96 L58 100 L58 103 L50 103 Z" fill="#fbbf24"/>
+    <!-- Лучник -->
+    <circle cx="74" cy="108" r="9" fill="#1e293b" stroke="#10b981" stroke-width="2.2"/>
+    <path d="M71 101 C 77 102, 79 106, 76 110" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+    <!-- Жрец -->
+    <circle cx="94" cy="104" r="9" fill="#1e293b" stroke="#fde047" stroke-width="2.2"/>
+    <ellipse cx="94" cy="96.5" rx="6" ry="2" fill="none" stroke="#fde047" stroke-width="1.8"/>
+  </g>
+
+  <!-- Искры -->
+  <circle cx="26" cy="30" r="2" fill="#fbbf24"/>
+  <circle cx="104" cy="36" r="1.8" fill="#f97316"/>
+  <circle cx="112" cy="58" r="1.5" fill="#fbbf24"/>
+  <circle cx="18" cy="70" r="1.4" fill="#f97316"/>
+</svg>
